@@ -1,10 +1,10 @@
 ## Music Sequencer Subsystem
 
-The **Music Sequencer Subsystem** provides access to all **Song** _Assets_ at runtime. It is derived from _GameInstanceSubsystem_, making available from when the game or application starts until it closes. Calling the function **`ApplyGameplayTag(...)`** will apply a single _GameplayTag_ to all **Songs**.
+The **Music Sequencer Subsystem** provides access to all **Song** _Assets_ at runtime. It is derived from _GameInstanceSubsystem_, which makes it available from when the game or application starts until it closes. Calling the function **`ApplyGameplayTag(...)`** will apply a single _GameplayTag_ to all **Songs**.
 
 ### GameplayTags
 
-Using _[GameplayTags](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-gameplay-tags-in-unreal-engine)_ will give you control without needing a **Song** reference or **Scene** name. Just set the _GameplayTags_ and you can freely set and change your custom names.
+Using _[GameplayTags](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-gameplay-tags-in-unreal-engine)_ will give you control without needing a **Song** reference or **Scene** name. NOTE: a **Song** _Asset_ must be cooked into a build in order to be found by the Music Sequencer Subsystem.
 
 You can choose to call **`ApplyGameplayTag(...)`** using either a **Song** reference, or the **Music Sequencer Subsystem**.
 

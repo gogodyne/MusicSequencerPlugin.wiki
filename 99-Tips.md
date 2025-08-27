@@ -43,3 +43,11 @@ _SoundWaves_ that have a tempo should be cut to fit a specific number of bars th
 _SoundWaves_ that are intended to be ambient, or without tempo, can be any length and triggered at any time.
 
 To create looping _SoundWaves_ without clicks, taper the first and last few samples in the file to zero volume.
+
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/WaveRolloffBefore.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/WaveRolloffBefore.png" width="300">
+</a>
+
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/WaveRolloffAfter.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/WaveRolloffAfter.png" width="300">
+</a>

@@ -1,5 +1,9 @@
 ## Binding to Events
 
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/BPGraphSubsystemBind.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/BPGraphSubsystemBind.png" width="300" align="right">
+</a>
+
 There are multiple event types to subscribe to.
 
 *   **Song** Beats, which includes the bar number

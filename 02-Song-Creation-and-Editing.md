@@ -5,9 +5,6 @@
 <a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSong.png">
 <img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSong.png" width="150" align="right">
 </a>
-<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png">
-<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png" width="150" align="right">
-</a>
 
 A **Song** is a custom _DataAsset_ used by the **Music Sequencer**.
 

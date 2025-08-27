@@ -1,21 +1,16 @@
 ## Song Creation and Editing
 
-<figure>
-	<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongGraph.png"><img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongGraph.png" width="300">
-	<figcaption>Song Graph</figcaption></a>
-</figure>
-
-<figure>
-	<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png"><img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png" width="150">
-	<figcaption>Song Asset</figcaption></a>
-</figure>
-
 ### Song
 
-<figure>
-	<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSong.png"><img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSong.png" width="150">
-	<figcaption>Song Node</figcaption></a>
-</figure>
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSong.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSong.png" width="150" align="right">
+</a>
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongGraph.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongGraph.png" width="300" align="right">
+</a>
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png" width="150" align="right">
+</a>
 
 A **Song** is a custom _DataAsset_ used by the **Music Sequencer**.
 
@@ -37,10 +32,9 @@ You can also drop _SoundWave_ files from the _Content Browser_ onto the **Song**
 
 ### Tracks
 
-<figure>
-	<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeTrack.png"><img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeTrack.png" width="150">
-	<figcaption>Track Node</figcaption></a>
-</figure>
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeTrack.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeTrack.png" width="150" align="right">
+</a>
 
 To create a **Track**, either right-click the _Graph Editor_ background, or drag off of a **Song Scene** _Pin_. Then from the menu that appears, choose "New Track".
 
@@ -48,10 +42,9 @@ You can also drop _SoundWave_ files from the _Content Browser_ onto the **Song**
 
 ### Sequences and Stems
 
-<figure>
-	<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/GraphDetails.png"><img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/GraphDetails.png" width="150">
-	<figcaption>Graph Details</figcaption></a>
-</figure>
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/GraphDetails.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/GraphDetails.png" width="150" align="right">
+</a>
 
 **Sequences** are listed in a **Track**, and **Stems** are listed in a **Sequence**.
 

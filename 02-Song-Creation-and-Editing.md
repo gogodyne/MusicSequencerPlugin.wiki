@@ -5,9 +5,6 @@
 <a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSong.png">
 <img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSong.png" width="150" align="right">
 </a>
-<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongGraph.png">
-<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongGraph.png" width="300" align="right">
-</a>
 <a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png">
 <img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png" width="150" align="right">
 </a>

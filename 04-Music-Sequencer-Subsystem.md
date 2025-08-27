@@ -4,6 +4,10 @@ The **Music Sequencer Subsystem** provides access to all **Song** _Assets_ at ru
 
 ### GameplayTags
 
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/BPGraphSubsystem.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/BPGraphSubsystem.png" width="300" align="right">
+</a>
+
 Using _[GameplayTags](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-gameplay-tags-in-unreal-engine)_ will give you control without needing a **Song** reference or **Scene** name. NOTE: a **Song** _Asset_ must be cooked into a build in order to be found by the Music Sequencer Subsystem.
 
 You can choose to call **`ApplyGameplayTag(...)`** using either a **Song** reference, or the **Music Sequencer Subsystem**.
@@ -23,10 +27,6 @@ The _GameplayTags_ that control **Songs** are set in **Song** _Properties_ and *
 ### Accessing the Music Sequencer Subsystem
 
 #### Blueprint
-
-<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSubsystem.png">
-<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSubsystem.png" width="150" align="right">
-</a>
 
 To add a **Music Sequencer Subsystem** _Blueprint Node_:
 

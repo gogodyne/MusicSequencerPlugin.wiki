@@ -24,7 +24,9 @@ The _GameplayTags_ that control **Songs** are set in **Song** _Properties_ and *
 
 #### Blueprint
 
-[<img src="img/NodeSubsystem.png" width="150" align="right">](img/NodeSubsystem.png)
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSubsystem.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSubsystem.png" width="150" align="right">
+</a>
 
 To add a **Music Sequencer Subsystem** _Blueprint Node_:
 

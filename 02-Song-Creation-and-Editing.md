@@ -1,7 +1,7 @@
 ## Song Creation and Editing
 
 <figure>
-	<a href="img/Runtime.png"><img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/Runtime.png" width="300">
+	<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongGraph.png"><img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongGraph.png" width="300">
 	<figcaption>Song Graph</figcaption></a>
 </figure>
 

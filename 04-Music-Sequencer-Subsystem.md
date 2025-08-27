@@ -14,6 +14,10 @@ You can choose to call **`ApplyGameplayTag(...)`** using either a **Song** refer
 
 The _GameplayTags_ that control **Songs** are set in **Song** _Properties_ and **Scene** _Properties_, found in the **Details Tab**.
 
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/BPGraphSongGameplayTag.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/BPGraphSongGameplayTag.png" width="300" align="right">
+</a>
+
 #### **Song** _GameplayTags_
 
 *   **BeginSongTags**

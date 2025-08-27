@@ -1,7 +1,7 @@
 ## Binding to Events
 
-<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/BPGraphSubsystemBind.png">
-<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/BPGraphSubsystemBind.png" width="300" align="right">
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/BPGraphSongBind.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/BPGraphSongBind.png" width="300" align="right">
 </a>
 
 There are multiple event types to subscribe to.
@@ -11,5 +11,9 @@ There are multiple event types to subscribe to.
 *   **Track** Play State, such as fading in and out
 
 Events bound to a **Song** reference will report from that **Song**.
+
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/BPGraphSubsystemBind.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/BPGraphSubsystemBind.png" width="300" align="right">
+</a>
 
 Events bound using the **Music Sequencer Subsystem** will report from all **Songs**.

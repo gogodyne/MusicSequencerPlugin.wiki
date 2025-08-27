@@ -49,7 +49,7 @@ You can also drop _SoundWave_ files from the _Content Browser_ onto the **Song**
 ### Sequences and Stems
 
 <figure>
-	<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/GraphDetails.png"><https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img src="img/GraphDetails.png" width="150">
+	<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/GraphDetails.png"><img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/GraphDetails.png" width="150">
 	<figcaption>Graph Details</figcaption></a>
 </figure>
 

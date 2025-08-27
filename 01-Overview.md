@@ -1,5 +1,9 @@
 ## Overview
 
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png" width="150" align="right">
+</a>
+
 ### Features
 
 *   Simple API: **BeginSong**, **FinishSong**, **TriggerScene**

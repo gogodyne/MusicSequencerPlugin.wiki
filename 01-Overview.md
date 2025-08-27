@@ -1,7 +1,7 @@
 ## Overview
 
-<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png">
-<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png" width="150" align="right">
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSubsystem.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/NodeSubsystem.png" width="150" align="right">
 </a>
 
 ### Features
@@ -12,6 +12,10 @@
 *   Custom _DataAsset_ and _Graph Editor_
 *   Sample-accurate timing using _Quartz Clock_ and _MetaSound_
 *   Delegates for beats and **Track** events
+
+<a href="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png">
+<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/SongAsset.png" width="150" align="right">
+</a>
 
 ### Song Elements
 

@@ -2,13 +2,13 @@
 
 [<img src="https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/ClassThumbnail.svg" width="75" align="right">](https://github.com/gogodyne/MusicSequencerPlugin/blob/main/docs/img/ClassThumbnail.svg)
 
-Dynamic Multitrack Loop Player Plugin for Unreal Engine 5.5, 5.6
+Dynamic Multitrack Loop Player Plugin for Unreal Engine
 
 ## What the Music Sequencer Does for You
 
-The **Music Sequencer** is like a robot DJ. You create a **Song** asset, arrange your loop files into **Sequences**, and at runtime the **Music Sequencer** will play them seamlessly, all aligned to bar boundaries.
+The **Music Sequencer** is like a robot DJ. You arrange the loop files of your song into **Sequences**, and at runtime the **Music Sequencer** will play them seamlessly and aligned to bar boundaries.
 
-A **Sequence** can play in order, randomized, or jump around. A **Track** can be set to fade in or out. **Tracks** can be played together and crossfaded. You have unlimited **Tracks** and **Sequences**.
+A **Sequence** can play in order, randomized, or jump around. **Tracks** can be set to fade in or out, played together, and crossfaded. You have unlimited **Tracks** and **Sequences**.
 
 You trigger **Scenes** at runtime to change which **Sequences** are playing.
 

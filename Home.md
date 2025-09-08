@@ -10,16 +10,16 @@ The **Music Sequencer** is like a robot DJ. You arrange the loop files of your s
 
 A **Sequence** can play in order, randomized, or jump around. **Tracks** can be set to fade in or out, played together, and crossfaded. You have unlimited **Tracks** and **Sequences**.
 
-You trigger **Scenes** at runtime to change which **Sequences** are playing.
+You trigger **Scenes** at runtime to change which **Sequences** are playing. In C++ or _Blueprints_, call...
 
-*   **BeginSong** and **FinishSong** to start or end a **Song**
-*   **TriggerScene** to start or stop **Sequences**
+*   **BeginSong** and **FinishSong** to start or end a **Song**.
+*   **TriggerScene** to start or stop **Sequences**.
 
 ## Features
 
-*   _Quartz Clock_ and _MetaSounds_: for synchronized and seamless playback.
-*   **Song** asset: configure your **Songs** with the custom _Graph Editor_.
-*   _GameplayTag_ support: an alternative to using references to **Songs** or the names of **Scenes**.
+*   _Quartz Clock_ and _MetaSounds_: for synchronized and seamless playback (_MetaSound_ plugin is required).
+*   **Song** _Asset_: custom _Asset_ with its own custom _Graph Editor_.
+*   _GameplayTag_ support: use _GameplayTags_ to control your **Songs**.
 *   **Music Sequencer Subsystem**: control all your **Songs** from anywhere at any time.
 *   Events: with _Event Binding_, your game or application can react to beats and changes in the **Song**.
 

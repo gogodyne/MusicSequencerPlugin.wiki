@@ -6,22 +6,17 @@ Dynamic Multitrack Loop Player Plugin for Unreal Engine
 
 ## What the Music Sequencer Does for You
 
-The **Music Sequencer** is like a robot DJ. You arrange the loop files of your song into **Sequences**, and at runtime the **Music Sequencer** will play them seamlessly and aligned to bar boundaries.
+The **Music Sequencer** is like a robot DJ. You arrange the loop or stem files of your song into sequences, and at runtime the **Music Sequencer** will play them seamlessly and aligned to bar boundaries.
 
-A **Sequence** can play in order, randomized, or jump around. **Tracks** can be set to fade in or out, played together, and crossfaded. You have unlimited **Tracks** and **Sequences**.
+A sequence can play in order, randomized, or jump around. Tracks can be set to fade in or out, played together, and crossfaded. A "Song" is a custom asset, and with 
+unlimited tracks and sequences.
 
-You trigger **Scenes** at runtime to change which **Sequences** are playing. In C++ or _Blueprints_, call...
+You trigger "Scenes" at runtime to change which sequences are playing. Songs are controlled through C++ or Blueprints:
 
 *   **BeginSong** and **FinishSong** to start or end a **Song**.
 *   **TriggerScene** to start or stop **Sequences**.
 
-## Features
-
-*   _Quartz Clock_ and _MetaSounds_: for synchronized and seamless playback (_MetaSound_ plugin is required).
-*   **Song** _Asset_: custom _Asset_ with its own custom _Graph Editor_.
-*   _GameplayTag_ support: use _GameplayTags_ to control your **Songs**.
-*   **Music Sequencer Subsystem**: control all your **Songs** from anywhere at any time.
-*   Events: with _Event Binding_, your game or application can react to beats and changes in the **Song**.
+The **Music Sequencer** is fully accessible from Blueprints. Although is an all-code plugin, you won't need to program in order to use it.
 
 ## Documentation
 

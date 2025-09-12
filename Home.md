@@ -17,11 +17,3 @@ You trigger "Scenes" at runtime to change which sequences are playing. Songs are
 *   **TriggerScene** to start or stop **Sequences**.
 
 The **Music Sequencer** is fully accessible from Blueprints. Although is an all-code plugin, you won't need to program in order to use it.
-
-## Documentation
-
-[https://github.com/gogodyne/MusicSequencerPlugin/wiki](https://github.com/gogodyne/MusicSequencerPlugin/wiki)
-
-## Issues, Reporting, and Feature Requests
-
-[https://github.com/gogodyne/MusicSequencerPlugin/issues](https://github.com/gogodyne/MusicSequencerPlugin/issues)
